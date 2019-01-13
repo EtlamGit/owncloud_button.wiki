@@ -441,10 +441,10 @@ label.infield {
 	opacity: .6;
 }
 
-+#body-login footer .info {
-+	white-space: nowrap;
-+}
-+
+-#body-login footer .info {
+-	white-space: nowrap;
+-}
+-
 /* Show password toggle */
 #showadminpass, #showdbpass {
 	position: absolute;
